@@ -1,4 +1,5 @@
-# kokutan
+# kokutan <img width="32" height="32" alt="icon32" src="https://github.com/user-attachments/assets/dd44374b-104b-4e19-9400-9e2da73796a6" />
+
 # こくたん
 
 **神戸大学 国際人間科学部向け 単位・卒業要件チェックツール　2026年度入学用**
