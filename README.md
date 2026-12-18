@@ -1,5 +1,6 @@
 # kokutan
-# こくたん <img width="48" height="48" alt="icon48" src="https://github.com/user-attachments/assets/ca66ea7a-1420-440d-bb5a-cea4f7295952" />
+# こくたん  <img width="32" height="32" alt="icon32" src="https://github.com/user-attachments/assets/85e461f8-ba9b-4d1d-9b15-3800ccce22b1" />
+
 
 
 
